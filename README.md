@@ -1,9 +1,12 @@
 # Hi, I'm Sohaib Rumi 👋
 
-**Game Development Expert & Founder of [Codanum](https://codanum.com)**  
-Leading a global studio delivering AAA titles, AR/VR experiences, UI/UX design, and technical solutions — backed by 4+ years of industry expertise.
+[Codanum](https://codanum.com) is a technology-driven software development and innovation company focused on building practical digital solutions for businesses and communities. We believe technology, particularly artificial intelligence, should not be limited to commercial growth but should also be used to address real-world social and environmental challenges.
 
-Based in Gujranwala, Pakistan • Passionate about crafting immersive digital worlds.
+One of our ongoing community initiatives involves collaborating with local real estate businesses to promote responsible urban development while protecting Punjab's fertile agricultural land. Through AI, data-driven research, and software development, we aim to find practical solutions that balance urban growth with agricultural preservation.
+
+At [Codanum](https://codanum.com), our vision is to bring technology, businesses, and communities together to create sustainable solutions with a meaningful and lasting impact.
+
+Our mission: To transform technology into practical solutions that benefit businesses, empower communities, and contribute to a sustainable futur
 
 ## 🌐 Socials
 [![Discord](https://img.shields.io/badge/Discord-7289DA?logo=discord&logoColor=white)](https://discord.gg/527906811425062933)
