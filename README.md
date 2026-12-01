@@ -3,15 +3,7 @@
 **Game Development Expert & Founder of [Codanum](https://codanum.com)**  
 Leading a global studio delivering AAA titles, AR/VR experiences, UI/UX design, and technical solutions — backed by 4+ years of industry expertise.
 
-Based in Lahore, Pakistan • Passionate about crafting immersive digital worlds.
-
-## 💫 About Me
-🔭 I’m currently working on **high-impact game projects and AR/VR innovations** at Codanum  
-👯 I’m looking to collaborate on **games, indie titles, Unreal/Unity prototypes, and XR experiences**  
-🤝 I’m looking for help with **talented 3D artists, multiplayer programmers, and narrative designers**  
-🌱 I’m currently learning **advanced Unreal Engine 5 features, Nanite/Lumen, and AI-driven gameplay systems**  
-💬 Ask me about **game development, studio management, AR/VR pipelines, and scaling dev teams**  
-⚡ Fun fact: **I've shipped features in over 20+ titles across consoles, PC, and mobile**
+Based in Gujranwala, Pakistan • Passionate about crafting immersive digital worlds.
 
 ## 🌐 Socials
 [![Discord](https://img.shields.io/badge/Discord-7289DA?logo=discord&logoColor=white)](https://discord.gg/527906811425062933)
