@@ -1,12 +1,17 @@
 # Hi, I'm Sohaib Rumi 👋
 
-[Codanum](https://codanum.com) is a technology-driven software development and innovation company focused on building practical digital solutions for businesses and communities. We believe technology, particularly artificial intelligence, should not be limited to commercial growth but should also be used to address real-world social and environmental challenges.
+**Role / Skillset:** Full-Stack Developer | Frontend & Backend Development | Web3 & Blockchain | AI Integration | API Development | Cloud Infrastructure
 
-One of our ongoing community initiatives involves collaborating with local real estate businesses to promote responsible urban development while protecting Punjab's fertile agricultural land. Through AI, data-driven research, and software development, we aim to find practical solutions that balance urban growth with agricultural preservation.
+**Years of Experience:** 5 years
 
-At [Codanum](https://codanum.com), our vision is to bring technology, businesses, and communities together to create sustainable solutions with a meaningful and lasting impact.
+**Location:** Norway — Available for remote opportunities worldwide.
 
-Our mission: To transform technology into practical solutions that benefit businesses, empower communities, and contribute to a sustainable futur
+**Short Introduction:**  
+I'm a Full-Stack Developer with 5 years of experience building scalable, secure and user-friendly digital products. I specialize in end-to-end software development, from technical architecture and frontend development to backend infrastructure, third-party integrations and deployment.
+
+I'm open to freelance projects, long-term collaborations and startup opportunities where I can contribute both technically and strategically.
+
+**Portfolio / LinkedIn / GitHub / Contact:** Available upon request. Feel free to DM me to discuss your project.
 
 ## 🌐 Socials
 [![Discord](https://img.shields.io/badge/Discord-7289DA?logo=discord&logoColor=white)](https://discord.gg/527906811425062933)
